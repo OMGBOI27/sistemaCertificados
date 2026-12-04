@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+infra/config.env
+*.pem
+.env
